@@ -6,283 +6,292 @@
 <title>On The Go Wash &amp; Glow | Edmonton Pressure Washing | Fleet Detailing</title>
 <meta name="description" content="Homeowners and Property Managers, Store Owners, and even Realtors recommend us to clean commercial exteriors and homes. Senior/Military Discounts.">
 <meta name="robots" content="noindex, follow">
-<meta name="theme-color" content="#3FA9F5">
+<meta name="theme-color" content="#262B30">
 <link rel="icon" href="images/icon-residential.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,100,400..700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --glow:#3FA9F5;
-  --glow-deep:#0E6FB5;
-  --glow-ink:#0A4F84;
-  --sun:#F79731;
-  --sun-deep:#C9670A;
-  --char:#262B30;
-  --char-2:#333A41;
-  --frost:#EDF6FD;
-  --frost-2:#DCEDFA;
-  --paper:#FFFFFF;
-  --text:#262B30;
-  --muted:#56616C;
-  --line:#CFE2F1;
-  --road:#E3EDF6;
+  --glow:#3FA9F5; --glow-deep:#0E6FB5; --glow-ink:#0A4F84; --glow-soft:#D8ECFC;
+  --sun:#F79731; --sun-soft:#FFF1E2;
+  --char:#262B30; --char-2:#343C44; --char-3:#4A545E;
+  --frost:#F2F8FD; --paper:#FFFFFF; --muted:#5B6672; --line:#D5E6F3;
   --wide:125%;
+  --shadow-lg:0 2px 4px rgba(10,79,132,.06),0 18px 40px -12px rgba(10,79,132,.22),0 50px 90px -40px rgba(38,43,48,.35);
+  --shadow-md:0 1px 2px rgba(10,79,132,.08),0 14px 30px -14px rgba(10,79,132,.28);
+  --ease:cubic-bezier(.65,.05,.3,1);
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);background:var(--paper);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{margin:0;font-family:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--char);background:var(--paper);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 img{max-width:100%;display:block}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
-.wrap{width:min(1220px,100% - 48px);margin-inline:auto}
-.wide{font-stretch:var(--wide)}
-h1,h2,h3{margin:0;line-height:1.02;letter-spacing:-.01em}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1260px,100% - 48px);margin-inline:auto}
+h1,h2,h3,h4{margin:0;line-height:1.02;letter-spacing:-.015em}
 p{margin:0}
+.display{font-stretch:var(--wide);font-weight:850;letter-spacing:-.03em}
 
-/* buttons */
-.btn{display:inline-flex;align-items:center;gap:.6em;font-weight:700;text-decoration:none;padding:1em 1.5em;border-radius:999px;font-size:.98rem;transition:transform .2s ease,background-color .2s ease,color .2s ease;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.65em;font-weight:700;text-decoration:none;padding:1.05em 1.7em;border-radius:999px;font-size:1rem;border:0;cursor:pointer;font-family:inherit;transition:transform .25s var(--ease),background-color .25s,color .25s,box-shadow .25s;white-space:nowrap}
 .btn svg{width:1.1em;height:1.1em;flex:none}
-.btn-sun{background:var(--sun);color:var(--char)}
-.btn-sun:hover{background:#ffab55}
+.btn-sun{background:var(--sun);color:var(--char);box-shadow:0 10px 24px -10px rgba(247,151,49,.8)}
+.btn-sun:hover{background:#FFA851;transform:translateY(-2px)}
+.btn-glass{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.btn-glass:hover{background:#fff;color:var(--char)}
 .btn-ink{background:var(--char);color:#fff}
-.btn-ink:hover{background:var(--glow-ink)}
-.btn-line{border:2px solid currentColor;padding:calc(1em - 2px) calc(1.5em - 2px)}
-.btn-line:hover{background:var(--char);color:#fff;border-color:var(--char)}
-.btn:active{transform:translateY(1px)}
+.btn-ink:hover{background:var(--glow-ink);transform:translateY(-2px)}
 
 /* utility bar */
-.util{background:var(--char);color:#D6DEE5;font-size:.86rem}
-.util .wrap{display:flex;gap:28px;align-items:center;justify-content:space-between;padding:9px 0;flex-wrap:wrap}
+.util{background:var(--char);color:#C9D3DC;font-size:.84rem}
+.util .wrap{display:flex;gap:24px;align-items:center;justify-content:space-between;padding:9px 0;flex-wrap:wrap}
 .util a{text-decoration:none;color:#fff}
 .util a:hover{color:var(--glow)}
-.util .left,.util .right{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
-.util svg{width:15px;height:15px;vertical-align:-3px;margin-right:6px;color:var(--glow)}
+.util .grp{display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+.util svg{width:15px;height:15px;vertical-align:-3px;margin-right:7px;color:var(--glow)}
+.util .chk{color:var(--sun)}
 
 /* header */
-header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px)}
-header.site::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(100deg,var(--glow) 0 62%,#fff 62% 63.2%,var(--sun) 63.2% 100%)}
-.hdr{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 0 19px}
-.brand img{height:54px;width:auto}
-nav.main{display:flex;gap:4px}
-nav.main a{font-weight:600;text-decoration:none;padding:.55em .8em;border-radius:8px;font-size:.95rem;color:var(--char-2)}
-nav.main a:hover{background:var(--frost);color:var(--glow-ink)}
-.hdr-cta{display:flex;gap:14px;align-items:center}
-.hdr-phone{text-decoration:none;font-weight:800;font-stretch:var(--wide);font-size:.95rem;color:var(--glow-ink)}
-.hdr-phone small{display:block;font-weight:500;font-stretch:100%;color:var(--muted);font-size:.74rem;line-height:1}
-.menu-btn{display:none;background:none;border:0;padding:8px;cursor:pointer}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.5) blur(12px);-webkit-backdrop-filter:saturate(1.5) blur(12px);box-shadow:0 1px 0 var(--line)}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 0}
+.brand img{height:56px;width:auto}
+nav.main{display:flex;gap:2px}
+nav.main a{position:relative;font-weight:600;text-decoration:none;padding:.6em .85em;font-size:.95rem;color:var(--char-2)}
+nav.main a::after{content:"";position:absolute;left:.85em;right:.85em;bottom:.25em;height:2px;background:var(--glow);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+nav.main a:hover{color:var(--glow-ink)}
+nav.main a:hover::after{transform:scaleX(1)}
+.hdr-cta{display:flex;gap:18px;align-items:center}
+.hdr-phone{display:flex;align-items:center;gap:10px;text-decoration:none}
+.hdr-phone .ic{width:42px;height:42px;border-radius:50%;background:var(--glow-soft);display:grid;place-items:center;color:var(--glow-ink)}
+.hdr-phone .ic svg{width:18px;height:18px}
+.hdr-phone b{display:block;font-stretch:var(--wide);font-size:.95rem;line-height:1.1;color:var(--char)}
+.hdr-phone small{display:block;color:var(--muted);font-size:.74rem;line-height:1.2}
+.menu-btn{display:none;background:none;border:0;padding:8px;cursor:pointer;color:var(--char)}
 .menu-btn svg{width:30px;height:30px}
 .mobile-nav{display:none}
 
 /* hero */
-.hero{position:relative;background:var(--frost);overflow:hidden;isolation:isolate}
-.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:40px;align-items:center;padding:72px 0 150px}
-.hero-copy{position:relative;z-index:2}
+.hero{position:relative;min-height:min(88vh,860px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;isolation:isolate;background:var(--char)}
+.hero-bg{position:absolute;inset:0;z-index:-2}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:60% 45%;animation:settle 9s ease-out forwards;transform:scale(1.09)}
+@keyframes settle{to{transform:scale(1)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(90deg,rgba(22,26,30,.92) 0%,rgba(22,26,30,.78) 32%,rgba(22,26,30,.25) 62%,rgba(22,26,30,0) 80%),
+  linear-gradient(0deg,rgba(22,26,30,.7) 0%,rgba(22,26,30,0) 40%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end;padding:120px 0 170px}
 .wipe{position:relative;display:inline-block}
-.wipe h1{font-size:clamp(3rem,6.6vw,6.1rem);font-weight:850;font-stretch:var(--wide);color:var(--char);line-height:.96;letter-spacing:-.025em}
-.wipe h1 .blue{color:var(--glow-deep);display:block}
-.grime{position:absolute;inset:-14px -20px;pointer-events:none;background:rgba(152,140,118,.34);backdrop-filter:blur(7px) sepia(.5);-webkit-backdrop-filter:blur(7px) sepia(.5);clip-path:inset(0 0 0 0);animation:clean 1.55s cubic-bezier(.65,.05,.3,1) .45s forwards;border-radius:10px}
-.grime::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 18% 30%,rgba(110,95,70,.35) 0 3px,transparent 4px),radial-gradient(circle at 62% 70%,rgba(110,95,70,.3) 0 5px,transparent 6px),radial-gradient(circle at 80% 22%,rgba(110,95,70,.28) 0 4px,transparent 5px),radial-gradient(circle at 40% 85%,rgba(110,95,70,.3) 0 3px,transparent 4px);background-size:140px 110px}
-.squeegee{position:absolute;top:-30px;bottom:-30px;left:-20px;width:18px;pointer-events:none;animation:sweep 1.55s cubic-bezier(.65,.05,.3,1) .45s forwards;opacity:1}
-.squeegee .blade{position:absolute;inset:0;border-radius:6px;background:linear-gradient(90deg,#1f2328 0 40%,#3c444c 40% 100%);box-shadow:0 0 0 2px rgba(255,255,255,.6)}
-.squeegee .handle{position:absolute;left:100%;top:50%;width:90px;height:10px;margin-top:-5px;border-radius:5px;background:var(--sun)}
-.squeegee .drip{position:absolute;left:-10px;width:8px;height:12px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:rgba(63,169,245,.7)}
-.squeegee .drip:nth-child(3){top:22%}.squeegee .drip:nth-child(4){top:58%;left:-14px}.squeegee .drip:nth-child(5){top:80%}
-@keyframes clean{to{clip-path:inset(0 0 0 100%)}}
-@keyframes sweep{0%{left:-20px;opacity:1}88%{opacity:1}100%{left:calc(100% + 10px);opacity:0}}
-.spark{position:absolute;width:34px;height:34px;color:var(--sun);opacity:0;animation:twinkle 2.6s ease 2s infinite}
-.spark.s1{right:-38px;top:-8px}
-.spark.s2{right:-8px;top:38%;width:20px;height:20px;color:var(--glow);animation-delay:2.7s}
-@keyframes twinkle{0%,100%{opacity:0;transform:scale(.4) rotate(0)}35%{opacity:1;transform:scale(1) rotate(20deg)}65%{opacity:.9;transform:scale(.9) rotate(35deg)}}
-.lede{margin-top:28px;font-size:clamp(1.15rem,1.6vw,1.38rem);font-weight:600;color:var(--char-2);max-width:34ch}
-.lede em{font-style:italic;color:var(--glow-ink)}
-.sub{margin-top:14px;color:var(--muted);max-width:52ch}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.wipe h1{font-size:clamp(3.1rem,7vw,6.6rem);line-height:.93;color:#fff}
+.wipe h1 span{display:block;color:var(--glow)}
+.grime{position:absolute;inset:-16px -22px;pointer-events:none;border-radius:12px;background:rgba(120,104,80,.42);backdrop-filter:blur(8px) sepia(.6);-webkit-backdrop-filter:blur(8px) sepia(.6);animation:clean 1.6s var(--ease) .55s forwards}
+.grime::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(circle at 18% 30%,rgba(70,58,40,.45) 0 3px,transparent 4px),radial-gradient(circle at 62% 70%,rgba(70,58,40,.4) 0 5px,transparent 6px),radial-gradient(circle at 80% 22%,rgba(70,58,40,.35) 0 4px,transparent 5px),radial-gradient(circle at 40% 85%,rgba(70,58,40,.4) 0 3px,transparent 4px);background-size:150px 120px}
+.squeegee{position:absolute;top:-34px;bottom:-34px;left:-22px;width:20px;pointer-events:none;animation:sweep 1.6s var(--ease) .55s forwards}
+.squeegee .blade{position:absolute;inset:0;border-radius:6px;background:linear-gradient(90deg,#15181b 0 42%,#4a535c 42% 100%);box-shadow:0 0 0 2px rgba(255,255,255,.75),0 0 24px rgba(63,169,245,.6)}
+.squeegee .handle{position:absolute;left:100%;top:50%;width:96px;height:11px;margin-top:-5.5px;border-radius:6px;background:var(--sun)}
+@keyframes clean{from{clip-path:inset(0 0 0 0)}to{clip-path:inset(0 0 0 100%)}}
+@keyframes sweep{0%{left:-22px;opacity:1}90%{opacity:1}100%{left:calc(100% + 12px);opacity:0}}
+.spark{position:absolute;color:var(--sun);opacity:0;animation:twinkle 2.8s ease 2.2s infinite}
+.spark.s1{width:38px;height:38px;right:-46px;top:-6px}
+.spark.s2{width:22px;height:22px;right:-12px;top:44%;color:#fff;animation-delay:2.9s}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.4) rotate(0)}35%{opacity:1;transform:scale(1) rotate(25deg)}65%{opacity:.9;transform:scale(.9) rotate(40deg)}}
+.lede{margin-top:30px;font-size:clamp(1.2rem,1.7vw,1.5rem);font-weight:600;max-width:30ch;line-height:1.35}
+.lede em{color:var(--glow);font-style:italic}
+.sub{margin-top:14px;color:#D2DAE1;max-width:50ch}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
 
-.hero-visual{position:relative;height:100%;min-height:480px}
-.stripes{position:absolute;inset:-40px -30vw -40px -40px;z-index:-1;background:
-  linear-gradient(112deg,transparent 0 22%,var(--glow) 22% 40%,transparent 40% 43%,var(--sun) 43% 49%,transparent 49%)}
-.screen{position:absolute;inset:6% 0 4% 6%;border-radius:38px 120px 38px 38px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(14,79,132,.55)}
-.screen img{width:100%;height:100%;object-fit:cover;object-position:62% 50%}
-.screen::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(255,255,255,.28) 0 18%,transparent 18% 100%);mix-blend-mode:screen}
-.badge{position:absolute;left:-26px;bottom:2%;background:var(--paper);border-radius:18px;padding:16px 20px 16px 16px;display:flex;gap:14px;align-items:center;max-width:300px;box-shadow:0 18px 40px -18px rgba(38,43,48,.45)}
-.badge img{width:58px}
-.badge b{display:block;font-stretch:var(--wide);font-size:.95rem;line-height:1.15}
-.badge span{font-size:.83rem;color:var(--muted);line-height:1.35;display:block;margin-top:3px}
+.hero-card{justify-self:end;width:100%;max-width:360px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:26px;padding:26px 26px 24px;backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);animation:rise .9s var(--ease) 1.4s both}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.hero-card img{width:96px}
+.hero-card b{display:block;margin-top:14px;font-stretch:var(--wide);font-size:1.15rem;line-height:1.2}
+.hero-card p{margin-top:8px;font-size:.92rem;color:#E1E7EC;line-height:1.5}
+.hero-card a{display:block;margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.25);font-stretch:var(--wide);font-weight:800;font-size:1.3rem;text-decoration:none}
+.hero-card a:hover{color:var(--glow)}
 
-/* road */
-.road{position:absolute;left:0;right:0;bottom:0;height:92px;background:var(--char);z-index:3}
-.road::before{content:"";position:absolute;left:0;right:0;top:50%;height:4px;margin-top:-2px;background:repeating-linear-gradient(90deg,var(--sun) 0 46px,transparent 46px 82px);animation:lane 1.2s linear infinite}
-.road::after{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:var(--glow)}
-@keyframes lane{to{background-position:-82px 0}}
-.road .rider{position:absolute;bottom:20px;left:-160px;width:96px;animation:ride 2.4s cubic-bezier(.2,.8,.25,1) .8s forwards}
-.road .rider img{width:100%;filter:brightness(0) invert(1) drop-shadow(0 0 0 #fff)}
-.road .rider::after{content:"";position:absolute;right:100%;bottom:10px;width:70px;height:3px;border-radius:2px;background:linear-gradient(90deg,transparent,rgba(63,169,245,.9));}
-@keyframes ride{to{left:min(58%,700px)}}
-.road .signs{position:absolute;inset:0;display:flex;align-items:center;justify-content:flex-end;gap:10px;padding-right:max(24px,calc((100% - 1220px)/2))}
-.road .signs a{color:#fff;text-decoration:none;font-weight:700;font-size:.85rem;padding:.45em .9em;border-radius:999px;background:var(--char-2);border:1px solid #48525c}
-.road .signs a:hover{background:var(--glow);border-color:var(--glow);color:var(--char)}
+.livery{position:absolute;left:-5%;right:-5%;bottom:58px;height:46px;z-index:2;transform:rotate(-2.2deg);transform-origin:left;background:linear-gradient(180deg,var(--glow) 0 62%,transparent 62% 70%,var(--sun) 70% 100%);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.rider{position:absolute;z-index:3;bottom:84px;left:-140px;width:92px;animation:ride 2.6s cubic-bezier(.2,.8,.25,1) .9s forwards}
+.rider img{width:100%;filter:brightness(0) invert(1) drop-shadow(0 4px 8px rgba(0,0,0,.4))}
+@keyframes ride{to{left:calc(100% - 180px);bottom:126px}}
+.hero-foot{position:absolute;left:0;right:0;bottom:0;height:60px;background:var(--frost);clip-path:polygon(0 100%,0 64%,100% 0,100% 100%)}
 
 /* discounts */
-.discounts{padding:96px 0 40px}
+.discounts{position:relative;z-index:4;padding:40px 0 30px}
 .tickets{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.ticket{position:relative;display:grid;grid-template-columns:44% 1fr;background:var(--paper);border:2px solid var(--line);border-radius:26px;overflow:hidden;min-height:250px}
-.ticket .ph{position:relative}
-.ticket .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ticket .tx{position:relative;padding:30px 30px 28px 34px;display:flex;flex-direction:column;justify-content:center;border-left:3px dashed var(--line)}
-.ticket .tx::before,.ticket .tx::after{content:"";position:absolute;left:-16px;width:28px;height:28px;border-radius:50%;background:var(--paper);border:2px solid var(--line)}
-.ticket .tx::before{top:-16px}.ticket .tx::after{bottom:-16px}
-.ticket h2{font-size:clamp(1.5rem,2.3vw,2rem);font-weight:800;font-stretch:var(--wide)}
-.ticket p{margin-top:10px;color:var(--muted)}
-.ticket a{margin-top:18px;font-weight:700;color:var(--glow-ink);text-decoration-thickness:2px;text-underline-offset:4px}
-.ticket.sun{border-color:#F7D3AC}
-.ticket.sun .tx{border-left-color:#F7D3AC}
-.ticket.sun .tx::before,.ticket.sun .tx::after{border-color:#F7D3AC}
-.ticket .tag{position:absolute;top:16px;left:16px;z-index:2;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:var(--glow);color:var(--char)}
+.ticket{position:relative;display:grid;grid-template-columns:46% 1fr;background:var(--paper);border-radius:28px;overflow:hidden;min-height:270px;box-shadow:var(--shadow-lg)}
+.ticket .ph{position:relative;overflow:hidden}
+.ticket .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.ticket:hover .ph img{transform:scale(1.05)}
+.ticket .tx{position:relative;padding:34px 34px 32px 38px;display:flex;flex-direction:column;justify-content:center;border-left:2px dashed var(--line)}
+.ticket .tx::before,.ticket .tx::after{content:"";position:absolute;left:-15px;width:28px;height:28px;border-radius:50%;background:var(--frost)}
+.ticket .tx::before{top:-14px}.ticket .tx::after{bottom:-14px}
+.ticket .tag{position:absolute;top:18px;left:18px;z-index:2;padding:.45em .9em;border-radius:999px;font-weight:800;font-size:.8rem;font-stretch:var(--wide);background:var(--glow);color:var(--char)}
 .ticket.sun .tag{background:var(--sun)}
-.ticket .tag svg{width:24px;height:24px}
+.ticket h2{font-size:clamp(1.55rem,2.3vw,2.05rem);font-weight:850;font-stretch:var(--wide)}
+.ticket p{margin-top:12px;color:var(--muted)}
+.ticket a{margin-top:20px;font-weight:700;color:var(--glow-ink);display:inline-flex;gap:8px;align-items:center;text-decoration:none}
+.ticket a span{border-bottom:2px solid currentColor}
+.discounts::before{content:"";position:absolute;inset:0;background:var(--frost);z-index:-1}
 
-/* route */
-.services{padding:70px 0 110px}
-.statement{max-width:900px}
-.statement p{font-size:clamp(1.55rem,3.1vw,2.6rem);font-weight:700;font-stretch:112%;line-height:1.18;letter-spacing:-.012em;color:var(--char)}
+/* services showcase */
+.services{background:var(--frost);padding:110px 0 120px}
+.statement{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end;padding-bottom:70px;border-bottom:1px solid var(--line)}
+.statement p{font-size:clamp(1.7rem,3.4vw,3rem);font-weight:750;font-stretch:112%;line-height:1.12;letter-spacing:-.02em;max-width:22ch}
 .statement p span{color:var(--glow-deep)}
-.statement .all{margin-top:26px}
-.route{position:relative;margin-top:70px;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr}
-.route .stop{min-height:420px}
-.route svg.path{position:absolute;inset:0;width:100%;height:100%;overflow:visible;z-index:0}
-.route .stop{position:static;z-index:2;display:flex;align-items:center}
-.route .stop .card{position:relative;z-index:2}
-.route .stop.l{grid-column:1;padding-right:12%}
-.route .stop.r{grid-column:2;padding-left:12%}
-.route .pin{position:absolute;z-index:3;width:128px;height:128px;margin:-64px 0 0 -64px;border-radius:50%;background:var(--paper);border:6px solid var(--char);display:grid;place-items:center}
-.route .pin img{width:68%;height:auto}
-.route .pin.fleet img{width:78%}
-.stop .card{background:var(--paper);padding:6px 0}
-.stop h3{font-size:clamp(1.7rem,2.6vw,2.35rem);font-weight:800;font-stretch:var(--wide);color:var(--char)}
-.stop p{margin-top:14px;color:var(--muted);max-width:46ch}
-.stop blockquote{margin:18px 0 0;padding:14px 18px;border-radius:0 14px 14px 0;border-left:5px solid var(--sun);background:#FFF5EA;font-style:italic;font-weight:500;color:var(--char-2);max-width:46ch}
-.stop .go{display:inline-flex;margin-top:20px;font-weight:700;color:var(--glow-ink);text-decoration-thickness:2px;text-underline-offset:5px}
-.scoot{position:absolute;z-index:4;width:86px;margin:-62px 0 0 -43px;pointer-events:none;transition:transform .2s linear;will-change:left,top}
-.scoot img{width:100%}
+.show{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;margin-top:70px}
+.frame{position:sticky;top:120px;height:min(72vh,640px);border-radius:34px;overflow:hidden;box-shadow:var(--shadow-lg);background:var(--char)}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(0 100% 0 0);transition:clip-path 1s var(--ease)}
+.frame img.on{clip-path:inset(0 0 0 0);z-index:2}
+.frame img.was{clip-path:inset(0 0 0 0);z-index:1}
+.frame .blade{position:absolute;z-index:3;top:-4%;bottom:-4%;width:14px;left:-30px;border-radius:7px;background:linear-gradient(90deg,#15181b 0 42%,#4a535c 42%);box-shadow:0 0 0 2px rgba(255,255,255,.8);opacity:0}
+.frame .blade.go{animation:bladego 1s var(--ease)}
+@keyframes bladego{0%{left:-30px;opacity:1}90%{opacity:1}100%{left:calc(100% + 10px);opacity:0}}
+.frame .label{position:absolute;z-index:4;left:22px;bottom:22px;display:flex;gap:12px;align-items:center;padding:10px 18px 10px 10px;border-radius:999px;background:rgba(255,255,255,.92);font-weight:800;font-stretch:var(--wide);font-size:.95rem;backdrop-filter:blur(8px)}
+.frame .label i{width:40px;height:40px;border-radius:50%;background:var(--frost);display:grid;place-items:center}
+.frame .label i img{position:static;width:26px;height:auto;clip-path:none}
+.svc{min-height:72vh;display:flex;flex-direction:column;justify-content:center;padding:30px 0;opacity:.32;transition:opacity .5s ease}
+.svc.active{opacity:1}
+.svc .ic{width:86px;height:86px;border-radius:24px;background:var(--paper);display:grid;place-items:center;box-shadow:var(--shadow-md)}
+.svc .ic img{width:62%}
+.svc .ic.fleet img{width:76%}
+.svc h3{margin-top:26px;font-size:clamp(1.9rem,3vw,2.7rem);font-weight:850;font-stretch:var(--wide)}
+.svc p{margin-top:16px;color:var(--muted);max-width:48ch}
+.svc blockquote{margin:22px 0 0;padding:18px 22px;border-radius:18px;background:var(--paper);border:1px solid var(--line);position:relative;font-style:italic;font-weight:500;color:var(--char-2);max-width:48ch}
+.svc blockquote::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:4px;border-radius:0 4px 4px 0;background:var(--sun)}
+.svc .go{margin-top:24px;align-self:flex-start;display:inline-flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:var(--glow-ink)}
+.svc .go i{width:34px;height:34px;border-radius:50%;background:var(--glow);display:grid;place-items:center;color:var(--char);transition:transform .3s var(--ease)}
+.svc .go:hover i{transform:translateX(4px)}
+.svc .go i svg{width:16px;height:16px}
+.svc .m-img{display:none}
 
 /* commercial */
-.commercial{position:relative;background:#000;color:#E7EDF2;overflow:hidden;isolation:isolate}
-.commercial .splash{position:absolute;right:-6%;top:-4%;width:72%;max-width:1100px;z-index:-1;opacity:.85;mix-blend-mode:screen}
-.commercial::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,var(--char) 0,#000 70%)}
-.commercial .wrap{padding:110px 0 100px}
-.commercial h2{font-size:clamp(2.4rem,5vw,4.6rem);font-weight:850;font-stretch:var(--wide);color:#fff;max-width:11ch;line-height:.98}
-.commercial .intro{margin-top:26px;max-width:56ch;font-size:1.1rem}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;max-width:720px;list-style:none;padding:0}
-.chips li{padding:.6em 1.1em;border-radius:999px;border:1.5px solid rgba(63,169,245,.55);color:#fff;font-weight:600;background:rgba(63,169,245,.08)}
-.commercial .note{margin-top:30px;max-width:56ch;color:#AFBAC4}
-.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:70px;border-top:1px solid #3a434c}
-.trio div{padding:30px 26px 6px 0;display:flex;align-items:center;gap:18px}
-.trio div+div{padding-left:26px;border-left:1px solid #3a434c}
-.trio img,.trio svg{width:54px;height:60px;object-fit:contain;flex:none}
-.trio b{font-size:1.28rem;font-stretch:var(--wide);color:#fff;font-weight:750}
+.commercial{position:relative;color:#fff;overflow:hidden;isolation:isolate;background:var(--char)}
+.commercial .bg{position:absolute;inset:0;z-index:-2}
+.commercial .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.commercial::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(22,26,30,.94) 0%,rgba(22,26,30,.82) 45%,rgba(22,26,30,.35) 100%)}
+.commercial .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;padding:130px 0}
+.commercial h2{font-size:clamp(2.5rem,5.2vw,4.8rem);line-height:.95;max-width:11ch}
+.commercial .intro{margin-top:26px;max-width:52ch;color:#DDE4EA;font-size:1.08rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0;padding:0;list-style:none}
+.chips li{display:flex;align-items:center;gap:9px;padding:.62em 1.15em;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);font-weight:600;backdrop-filter:blur(6px)}
+.chips li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--glow)}
+.commercial .note{margin-top:28px;max-width:52ch;color:#B9C4CE}
+.inset{position:relative}
+.inset .pic{border-radius:30px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.inset .pic img{width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+.inset::before{content:"";position:absolute;inset:26px -26px -26px 26px;border-radius:30px;border:2px solid var(--glow);z-index:-1}
+.trio{position:absolute;left:-60px;bottom:-30px;right:30px;display:grid;grid-template-columns:repeat(3,1fr);background:var(--paper);color:var(--char);border-radius:22px;box-shadow:var(--shadow-lg);overflow:hidden}
+.trio div{display:flex;flex-direction:column;align-items:center;gap:10px;padding:20px 10px;text-align:center}
+.trio div+div{border-left:1px solid var(--line)}
+.trio img,.trio svg{height:44px;width:auto}
+.trio b{font-size:.86rem;font-stretch:112%;font-weight:800;line-height:1.2}
 
 /* gallery */
-.gallery{background:var(--frost);padding:90px 0}
-.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:start}
-.strip figure{margin:0;border-radius:24px;overflow:hidden;position:relative;aspect-ratio:1}
-.strip figure:nth-child(2){margin-top:60px}
-.strip figure:nth-child(3){margin-top:24px}
-.strip figure:nth-child(4){margin-top:84px}
-.strip img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
-.strip figure::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.45) 45%,transparent 60%);transform:translateX(-120%);transition:transform .9s ease}
-.strip figure:hover::after{transform:translateX(120%)}
-.strip figure:hover img{transform:scale(1.04)}
+.gallery{padding:130px 0 110px}
+.bento{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:20px;height:min(82vh,720px)}
+.bento figure{position:relative;margin:0;border-radius:30px;overflow:hidden;background:var(--char)}
+.bento figure:first-child{grid-row:1/3}
+.bento img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.bento figure:hover img{transform:scale(1.05)}
+.bento figcaption{position:absolute;left:18px;bottom:18px;padding:.55em 1.1em;border-radius:999px;background:rgba(255,255,255,.94);font-weight:800;font-stretch:112%;font-size:.92rem}
+.bento figure::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.35) 48%,transparent 60%);transform:translateX(-120%);transition:transform 1.1s var(--ease);pointer-events:none}
+.bento figure:hover::after{transform:translateX(120%)}
 
 /* contact */
-.contact{padding:100px 0}
-.contact .grid{display:grid;grid-template-columns:.9fr 1.1fr;border-radius:34px;overflow:hidden;background:var(--paper);border:2px solid var(--line)}
-.c-info{background:var(--glow);color:var(--char);padding:54px 48px;position:relative;overflow:hidden}
-.c-info::after{content:"";position:absolute;right:-70px;bottom:-70px;width:260px;height:260px;border-radius:50%;border:34px solid rgba(255,255,255,.22)}
-.c-info h2{font-size:clamp(2.2rem,3.8vw,3.4rem);font-weight:850;font-stretch:var(--wide)}
-.c-info .big{display:block;margin-top:28px;font-size:clamp(1.6rem,2.6vw,2.2rem);font-weight:800;font-stretch:var(--wide);text-decoration:none;color:var(--char)}
-.c-info .big:hover{color:#fff}
-.c-info .mail{display:inline-block;margin-top:8px;font-weight:600;font-size:1.1rem;color:var(--char)}
-.c-info .ins{margin-top:34px;padding-top:22px;border-top:2px solid rgba(38,43,48,.25);font-style:italic;max-width:42ch;position:relative;z-index:1}
-form.c-form{padding:50px 48px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.field{display:flex;flex-direction:column;gap:7px}
+.contact{padding:0 0 120px}
+.c-grid{display:grid;grid-template-columns:.95fr 1.05fr;border-radius:36px;overflow:hidden;box-shadow:var(--shadow-lg);background:var(--paper)}
+.c-info{position:relative;padding:60px 54px;color:#fff;background:var(--glow-ink);overflow:hidden;isolation:isolate}
+.c-info .bgimg{position:absolute;inset:0;z-index:-2}
+.c-info .bgimg img{width:100%;height:100%;object-fit:cover;opacity:.28;mix-blend-mode:luminosity}
+.c-info::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(160deg,rgba(14,111,181,.85),rgba(10,79,132,.95))}
+.c-info h2{font-size:clamp(2.4rem,4vw,3.6rem)}
+.c-row{display:flex;gap:16px;align-items:center;margin-top:30px;text-decoration:none}
+.c-row i{width:54px;height:54px;border-radius:16px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);display:grid;place-items:center;flex:none}
+.c-row i svg{width:22px;height:22px}
+.c-row b{display:block;font-stretch:var(--wide);font-size:clamp(1.2rem,2vw,1.55rem);line-height:1.15}
+.c-row small{display:block;color:#CFE6F8;font-size:.82rem}
+.c-row:hover b{color:var(--sun)}
+.c-info .ins{margin-top:40px;padding:18px 20px;border-radius:18px;background:rgba(0,0,0,.18);font-style:italic;color:#E3F0FA;max-width:44ch}
+form.c-form{padding:56px 52px;display:grid;grid-template-columns:1fr 1fr;gap:18px;align-content:center}
+.field{display:flex;flex-direction:column;gap:8px}
 .field.full{grid-column:1/-1}
-.field label{font-weight:700;font-size:.9rem}
-.field input,.field select,.field textarea{font:inherit;font-size:1rem;color:var(--text);padding:.85em 1em;border-radius:14px;border:2px solid var(--line);background:var(--frost);transition:border-color .2s,background-color .2s}
-.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--glow);background:#fff}
-.field textarea{min-height:130px;resize:vertical}
-.c-form .btn{justify-self:start;border:0;cursor:pointer;font-family:inherit}
+.field label{font-weight:700;font-size:.88rem;color:var(--char-2)}
+.field input,.field select,.field textarea{font:inherit;font-size:1rem;color:var(--char);padding:.95em 1.1em;border-radius:14px;border:1.5px solid var(--line);background:var(--frost);transition:border-color .2s,background-color .2s,box-shadow .2s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--glow);background:#fff;box-shadow:0 0 0 4px rgba(63,169,245,.18)}
+.field textarea{min-height:140px;resize:vertical}
+.c-form .btn{justify-self:start}
 
 /* footer */
-footer.site{background:var(--char);color:#B9C3CC;position:relative}
-footer.site::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(100deg,var(--glow) 0 62%,var(--char) 62% 63.2%,var(--sun) 63.2% 100%)}
-.f-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px;padding:76px 0 50px}
-.f-top img.logo{width:260px;max-width:100%}
-.f-top h4{margin:0 0 16px;color:#fff;font-stretch:var(--wide);font-size:1rem}
-.f-top ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
-.f-top a{text-decoration:none;color:#D9E1E8}
+footer.site{position:relative;background:var(--char);color:#AEB9C3;overflow:hidden}
+footer.site::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,var(--glow) 0 70%,var(--sun) 70%)}
+.f-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.3fr;gap:44px;padding:84px 0 56px}
+.f-top img.logo{width:270px;max-width:100%}
+.f-top .blurb{margin-top:22px;max-width:38ch;font-size:.95rem}
+.f-top h4{margin:0 0 18px;color:#fff;font-stretch:var(--wide);font-size:1rem}
+.f-top ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.f-top a{text-decoration:none;color:#D9E1E8;transition:color .2s}
 .f-top a:hover{color:var(--glow)}
-.f-top .blurb{margin-top:20px;max-width:38ch;font-size:.95rem}
-.f-bot{border-top:1px solid #3d464f;padding:22px 0 26px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.88rem}
+.f-bot{border-top:1px solid #3D464F;padding:24px 0 28px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.88rem}
 .f-bot a{color:#fff}
 .f-bot a:hover{color:var(--glow)}
-
 .call-fab{display:none}
 
 /* responsive */
-@media (max-width:1100px){
-  nav.main a{padding:.5em .55em;font-size:.9rem}
-  .hdr-phone{display:none}
+@media (max-width:1180px){
+  nav.main a{padding:.55em .55em;font-size:.9rem}
+  nav.main a::after{left:.55em;right:.55em}
+  .hdr-phone .txt{display:none}
 }
-@media (max-width:960px){
+@media (max-width:980px){
   nav.main,.hdr-cta .btn{display:none}
-  .hdr-phone{display:block}
   .menu-btn{display:block}
-  .mobile-nav.open{display:grid;gap:2px;padding:0 0 18px}
-  .mobile-nav a{padding:.7em .4em;font-weight:600;text-decoration:none;border-bottom:1px solid var(--frost-2)}
-  .hero .wrap{grid-template-columns:1fr;padding:48px 0 130px}
-  .hero-visual{min-height:380px}
-  .stripes{inset:-20px -40px -20px -40px}
-  .badge{left:8px}
+  .mobile-nav.open{display:grid;padding:0 0 16px}
+  .mobile-nav a{padding:.75em .2em;font-weight:600;text-decoration:none;border-bottom:1px solid var(--line)}
+  .hero .wrap{grid-template-columns:1fr;padding:90px 0 170px}
+  .hero::before{background:linear-gradient(0deg,rgba(22,26,30,.92) 0%,rgba(22,26,30,.7) 55%,rgba(22,26,30,.35) 100%)}
+  .hero-card{justify-self:start}
   .tickets{grid-template-columns:1fr}
-  .route{grid-template-columns:1fr;grid-auto-rows:auto;gap:46px;padding-left:96px;margin-top:50px}
-  .route svg.path,.scoot{display:none}
-  .route::before{content:"";position:absolute;left:34px;top:0;bottom:0;width:26px;background:var(--road);border-radius:13px}
-  .route::after{content:"";position:absolute;left:46px;top:10px;bottom:10px;width:2px;background:repeating-linear-gradient(180deg,#fff 0 14px,transparent 14px 26px)}
-  .route .stop{min-height:0;position:relative;grid-column:1 !important;grid-row:auto !important;padding:0 !important;align-items:flex-start}
-  .route .pin{position:absolute;left:-96px !important;top:0 !important;width:94px;height:94px;margin:0;border-width:5px}
-  .trio{grid-template-columns:1fr}
-  .trio div+div{border-left:0;padding-left:0;border-top:1px solid #3a434c}
-  .strip{grid-template-columns:1fr 1fr}
-  .strip figure:nth-child(n){margin-top:0}
-  .strip figure:nth-child(even){margin-top:40px}
-  .contact .grid{grid-template-columns:1fr}
+  .statement{grid-template-columns:1fr;gap:26px}
+  .show{grid-template-columns:1fr;gap:0;margin-top:40px}
+  .frame{display:none}
+  .svc{min-height:0;opacity:1;padding:40px 0}
+  .svc+.svc{border-top:1px solid var(--line)}
+  .svc .m-img{display:block;border-radius:24px;overflow:hidden;aspect-ratio:16/10;margin-bottom:26px;box-shadow:var(--shadow-md)}
+  .svc .m-img img{width:100%;height:100%;object-fit:cover}
+  .commercial .wrap{grid-template-columns:1fr;padding:100px 0 130px}
+  .inset{max-width:520px}
+  .trio{left:-10px;right:-10px}
+  .bento{grid-template-columns:1fr 1fr;grid-template-rows:auto;height:auto}
+  .bento figure:first-child{grid-column:1/-1;grid-row:auto;aspect-ratio:16/10}
+  .bento figure{aspect-ratio:1}
+  .c-grid{grid-template-columns:1fr}
   .f-top{grid-template-columns:1fr 1fr}
 }
 @media (max-width:640px){
-  .util .right{display:none}
-  .brand img{height:42px}
+  body{font-size:16px}
+  .util .grp.r{display:none}
+  .brand img{height:44px}
   .hdr-phone{display:none}
-  .road .signs{display:none}
-  .road{height:70px}
-  .road .rider{width:74px;bottom:14px}
+  .wipe h1{font-size:clamp(2.6rem,12vw,3.4rem)}
+  .livery{height:32px;bottom:48px}
+  .rider{width:66px}
+  @keyframes ride{to{left:calc(100% - 110px);bottom:98px}}
   .ticket{grid-template-columns:1fr}
-  .ticket .ph{height:200px}
-  .ticket .tx{border-left:0;border-top:3px dashed var(--line)}
-  .ticket .tx::before{top:-16px;left:-16px}.ticket .tx::after{top:-16px;right:-16px;left:auto;bottom:auto}
-  .route{padding-left:78px}
-  .route::before{left:22px}.route::after{left:34px}
-  .route .pin{left:-80px !important;width:72px;height:72px;border-width:4px}
-  form.c-form{grid-template-columns:1fr;padding:34px 24px}
-  .c-info{padding:40px 26px}
+  .ticket .ph{height:210px}
+  .ticket .tx{border-left:0;border-top:2px dashed var(--line);padding:28px 26px}
+  .ticket .tx::before{left:-14px;top:-15px}.ticket .tx::after{left:auto;right:-14px;top:-15px;bottom:auto}
+  .trio{position:relative;left:0;right:0;bottom:0;margin-top:-40px;margin-inline:14px}
+  .trio b{font-size:.76rem}
+  .bento{grid-template-columns:1fr}
+  .bento figure{aspect-ratio:4/3}
+  .c-info{padding:44px 26px}
+  form.c-form{grid-template-columns:1fr;padding:36px 24px}
   .f-top{grid-template-columns:1fr}
-  .call-fab{display:flex;position:fixed;z-index:60;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom,0px));justify-content:center;box-shadow:0 12px 30px -10px rgba(0,0,0,.5)}
-  footer.site{padding-bottom:80px}
+  .call-fab{display:flex;position:fixed;z-index:60;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom,0px));box-shadow:0 14px 30px -10px rgba(0,0,0,.55)}
+  footer.site{padding-bottom:84px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}
-  .grime,.squeegee{display:none}
-  .road .rider{left:min(58%,700px)}
+  .grime,.squeegee,.frame .blade{display:none}
+  .hero-bg img{transform:none}
+  .rider{left:calc(100% - 180px);bottom:126px}
 }
 </style>
 </head>
@@ -290,13 +299,14 @@ footer.site::before{content:"";position:absolute;left:0;right:0;top:0;height:6px
 
 <div class="util">
   <div class="wrap">
-    <div class="left">
+    <div class="grp">
       <a href="tel:+17806674233"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(780) 667-4233</a>
       <a href="mailto:jason@washandglow.ca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>jason@washandglow.ca</a>
     </div>
-    <div class="right">
-      <span>Fully insured and WCB covered</span>
-      <span>Licensed and registered in Edmonton</span>
+    <div class="grp r">
+      <span><svg class="chk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Fully insured</span>
+      <span><svg class="chk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Workers covered by WCB</span>
+      <span><svg class="chk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Licensed and registered Edmonton company</span>
     </div>
   </div>
 </div>
@@ -304,7 +314,7 @@ footer.site::before{content:"";position:absolute;left:0;right:0;top:0;height:6px
 <header class="site">
   <div class="wrap">
     <div class="hdr">
-      <a class="brand" href="https://washandglow.ca/" aria-label="On The Go Wash and Glow home"><img src="images/logo.svg" alt="On The Go Wash and Glow, Mobile Cleaning Solutions" width="245" height="54"></a>
+      <a class="brand" href="https://washandglow.ca/" aria-label="On The Go Wash and Glow home"><img src="images/logo.svg" alt="On The Go Wash and Glow, Mobile Cleaning Solutions" width="252" height="56"></a>
       <nav class="main" aria-label="Main">
         <a href="https://washandglow.ca/about/">About</a>
         <a href="https://washandglow.ca/services/">All Services</a>
@@ -314,7 +324,7 @@ footer.site::before{content:"";position:absolute;left:0;right:0;top:0;height:6px
         <a href="https://washandglow.ca/solar-panels/">Solar Panels</a>
       </nav>
       <div class="hdr-cta">
-        <a class="hdr-phone" href="tel:+17806674233"><small>Call us</small>(780) 667-4233</a>
+        <a class="hdr-phone" href="tel:+17806674233"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span class="txt"><small>Call us</small><b>(780) 667-4233</b></span></a>
         <a class="btn btn-ink" href="#contact">Contact</a>
         <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
       </div>
@@ -333,12 +343,13 @@ footer.site::before{content:"";position:absolute;left:0;right:0;top:0;height:6px
 
 <main>
 <section class="hero">
+  <div class="hero-bg"><img src="images/hero-residential-soft-wash.jpg" alt="On The Go Wash and Glow technician soft washing the siding of an Edmonton home" width="1212" height="768" fetchpriority="high"></div>
   <div class="wrap">
-    <div class="hero-copy">
+    <div>
       <div class="wipe">
-        <h1>No pressure, <span class="blue">no worries!</span></h1>
+        <h1 class="display">No pressure, <span>no worries!</span></h1>
         <div class="grime" aria-hidden="true"></div>
-        <div class="squeegee" aria-hidden="true"><span class="blade"></span><span class="handle"></span><span class="drip"></span><span class="drip"></span><span class="drip"></span></div>
+        <div class="squeegee" aria-hidden="true"><span class="blade"></span><span class="handle"></span></div>
         <svg class="spark s1" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z"/></svg>
         <svg class="spark s2" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z"/></svg>
       </div>
@@ -346,42 +357,37 @@ footer.site::before{content:"";position:absolute;left:0;right:0;top:0;height:6px
       <p class="sub">We provide automotive fleet detailing, residential exterior cleaning, pressure washing, and soft washing services.</p>
       <div class="hero-actions">
         <a class="btn btn-sun" href="https://washandglow.ca/services/">All Services</a>
-        <a class="btn btn-line" href="tel:+17806674233"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(780) 667-4233</a>
+        <a class="btn btn-glass" href="#contact">Contact Us</a>
       </div>
     </div>
-    <div class="hero-visual">
-      <div class="stripes" aria-hidden="true"></div>
-      <div class="screen"><img src="images/pressure-washing-hero.jpg" alt="Technician pressure washing concrete steps outside a building" width="1884" height="722" fetchpriority="high"></div>
-      <div class="badge"><img src="images/icon-fleet.png" alt="" width="420" height="226"><div><b>Mobile cleaning solutions</b><span>Fully insured, workers covered by WCB.</span></div></div>
-    </div>
+    <aside class="hero-card" aria-label="Contact">
+      <img src="images/icon-fleet.png" alt="" width="420" height="226">
+      <b>Mobile cleaning solutions</b>
+      <p>On The Go Wash and Glow fully insured, and workers are covered by WCB.</p>
+      <a href="tel:+17806674233">(780) 667-4233</a>
+    </aside>
   </div>
-  <div class="road" aria-label="Services">
-    <div class="rider" aria-hidden="true"><img src="images/scooter.png" alt=""></div>
-    <div class="signs">
-      <a href="https://washandglow.ca/residential/">Residential</a>
-      <a href="https://washandglow.ca/commercial-services/">Commercial</a>
-      <a href="https://washandglow.ca/fleet/">Fleet</a>
-      <a href="https://washandglow.ca/solar-panels/">Solar Panels</a>
-    </div>
-  </div>
+  <div class="livery" aria-hidden="true"></div>
+  <div class="rider" aria-hidden="true"><img src="images/scooter.png" alt=""></div>
+  <div class="hero-foot" aria-hidden="true"></div>
 </section>
 
 <section class="discounts" aria-label="Discounts">
   <div class="wrap tickets">
     <article class="ticket">
-      <div class="ph"><span class="tag" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5 5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg></span><img src="images/senior-discount.jpg" alt="Senior couple sharing breakfast at home" loading="lazy" width="1400" height="934"></div>
+      <div class="ph"><span class="tag">Seniors</span><img src="images/senior-discount.jpg" alt="Senior couple sharing breakfast at home" loading="lazy" width="1400" height="934"></div>
       <div class="tx">
         <h2>Senior Discount</h2>
         <p>We provide seniors with a discount on residential services. Talk to us to find out more.</p>
-        <a href="tel:+17806674233">Talk to us</a>
+        <a href="tel:+17806674233"><span>Talk to us</span></a>
       </div>
     </article>
     <article class="ticket sun">
-      <div class="ph"><span class="tag" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5 5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg></span><img src="images/military-discount.jpg" alt="Canadian flag patches on military uniforms" loading="lazy" width="1400" height="956"></div>
+      <div class="ph"><span class="tag">Military</span><img src="images/military-discount.jpg" alt="Canadian flag patches on military uniforms" loading="lazy" width="1400" height="956"></div>
       <div class="tx">
         <h2>Military Discount</h2>
         <p>Discount on services for troops and their families while they are away. Just one way we can show our support.</p>
-        <a href="tel:+17806674233">Talk to us</a>
+        <a href="tel:+17806674233"><span>Talk to us</span></a>
       </div>
     </article>
   </div>
@@ -390,85 +396,95 @@ footer.site::before{content:"";position:absolute;left:0;right:0;top:0;height:6px
 <section class="services" id="services">
   <div class="wrap">
     <div class="statement">
-      <p>We provide <span>automotive fleet detailing</span>, residential exterior cleaning, pressure washing, and soft washing services.</p>
-      <a class="btn btn-ink all" href="https://washandglow.ca/services/">All Services</a>
+      <p>We provide <span>automotive fleet detailing, residential exterior cleaning,</span> pressure washing, and soft washing services.</p>
+      <a class="btn btn-ink" href="https://washandglow.ca/services/">All Services</a>
     </div>
 
-    <div class="route" id="route">
-      <svg class="path" viewBox="0 0 1000 1600" preserveAspectRatio="none" aria-hidden="true">
-        <path id="roadPath" d="M500 0 C500 100 780 90 780 200 C780 400 220 400 220 600 C220 800 780 800 780 1000 C780 1200 220 1200 220 1400 C220 1510 500 1500 500 1600" fill="none" stroke="var(--road)" stroke-width="44" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
-        <path d="M500 0 C500 100 780 90 780 200 C780 400 220 400 220 600 C220 800 780 800 780 1000 C780 1200 220 1200 220 1400 C220 1510 500 1500 500 1600" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="16 14" vector-effect="non-scaling-stroke"/>
-      </svg>
+    <div class="show">
+      <div class="frame" id="frame" aria-hidden="true">
+        <img class="on" data-i="0" src="images/hero-residential-soft-wash.jpg" alt="">
+        <img data-i="1" src="images/commercial-sidewalk.jpg" alt="">
+        <img data-i="2" src="images/fleet-detailing.jpg" alt="">
+        <img data-i="3" src="images/solar-panel-cleaning.jpg" alt="">
+        <span class="blade"></span>
+        <span class="label"><i><img id="lblIcon" src="images/icon-residential.png" alt=""></i><span id="lblText">Residential</span></span>
+      </div>
 
-
-      <div class="stop l" style="grid-row:1">
-        <a class="pin" href="https://washandglow.ca/residential/" style="left:78%;top:12.5%" aria-label="Residential Exterior Cleaning Services"><img src="images/icon-residential.png" alt="" width="360" height="297"></a><div class="card">
-        <h3>Residential Exterior Cleaning Services</h3>
-        <p>Homeowners and property management companies can use On the Go Wash and Glow as their go-to pressure washing provider and save costs with top-notch services. Services provided include: Full home exterior cleaning, windows, decks and fences, eavestroughs and gutters.</p>
-        <blockquote>Service results in beautifully restored decks and fences, spotless windows, and clean exterior surfaces. Customer service is fantastic and staff are well spoken, courteous, and very professional.</blockquote>
-        <a class="go" href="https://washandglow.ca/residential/">Residential services</a>
-      </div></div>
-
-      <div class="stop r" style="grid-row:2">
-        <a class="pin" href="https://washandglow.ca/commercial-services/" style="left:22%;top:37.5%" aria-label="Commercial Services"><img src="images/icon-commercial.png" alt="" width="360" height="341"></a><div class="card">
-        <h3>Commercial Services</h3>
-        <p>Commercial property managers, store owners, and even realtors recommend On the Go Wash and Glow to clean commercial exteriors and facilities. Improve the value of the property for sale, impress your tenants, and attract more customers with a clean property at a better rate and with work being done by professional and courteous cleaners.</p>
-        <a class="go" href="https://washandglow.ca/commercial-services/">Commercial services</a>
-      </div></div>
-
-      <div class="stop l" style="grid-row:3">
-        <a class="pin fleet" href="https://washandglow.ca/fleet/" style="left:78%;top:62.5%" aria-label="Fleet Maintenance"><img src="images/icon-fleet.png" alt="" width="420" height="226"></a><div class="card">
-        <h3>Fleet Maintenance</h3>
-        <p>Emergency services, corporate fleet operators, and businesses with 2 or more vehicles can all benefit from On the Go Wash and Glow fleet maintenance services. Services include vehicle detailing, sanitization, cleaning of biohazard (and disinfection), and pre-sale cleaning.</p>
-        <blockquote>Service results in clean and safe fleet vehicles.</blockquote>
-        <a class="go" href="https://washandglow.ca/fleet/">Fleet services</a>
-      </div></div>
-
-      <div class="stop r" style="grid-row:4">
-        <a class="pin" href="https://washandglow.ca/solar-panels/" style="left:22%;top:87.5%" aria-label="Solar Panel Cleaning"><img src="images/icon-solar.png" alt="" width="360" height="309"></a><div class="card">
-        <h3>Solar Panel Cleaning</h3>
-        <p>Clean solar panels improve the amount of energy (substantially) that a solar panel can produce. Solar panels are often expensive components for power generation so they must be cleaned with care. On the Go Wash and Glow offers cost-effective solar panel cleaning solutions.</p>
-        <a class="go" href="https://washandglow.ca/solar-panels/">Solar panel cleaning</a>
-      </div></div>
-
-      <div class="scoot" id="scoot" aria-hidden="true"><img src="images/scooter.png" alt=""></div>
+      <div class="list">
+        <article class="svc active" data-i="0" data-label="Residential" data-icon="images/icon-residential.png">
+          <div class="m-img"><img src="images/hero-residential-soft-wash.jpg" alt="Soft washing a home exterior" loading="lazy"></div>
+          <div class="ic"><img src="images/icon-residential.png" alt="" width="360" height="297"></div>
+          <h3>Residential Exterior Cleaning Services</h3>
+          <p>Homeowners and property management companies can use On the Go Wash and Glow as their go-to pressure washing provider and save costs with top-notch services. Services provided include: Full home exterior cleaning, windows, decks and fences, eavestroughs and gutters.</p>
+          <blockquote>Service results in beautifully restored decks and fences, spotless windows, and clean exterior surfaces. Customer service is fantastic and staff are well spoken, courteous, and very professional.</blockquote>
+          <a class="go" href="https://washandglow.ca/residential/">Residential <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+        </article>
+        <article class="svc" data-i="1" data-label="Commercial" data-icon="images/icon-commercial.png">
+          <div class="m-img"><img src="images/commercial-sidewalk.jpg" alt="Pressure washing a commercial sidewalk" loading="lazy"></div>
+          <div class="ic"><img src="images/icon-commercial.png" alt="" width="360" height="341"></div>
+          <h3>Commercial Services</h3>
+          <p>Commercial property managers, store owners, and even realtors recommend On the Go Wash and Glow to clean commercial exteriors and facilities. Improve the value of the property for sale, impress your tenants, and attract more customers with a clean property at a better rate and with work being done by professional and courteous cleaners.</p>
+          <a class="go" href="https://washandglow.ca/commercial-services/">Commercial <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+        </article>
+        <article class="svc" data-i="2" data-label="Fleet" data-icon="images/icon-fleet.png">
+          <div class="m-img"><img src="images/fleet-detailing.jpg" alt="Washing a white fleet van" loading="lazy"></div>
+          <div class="ic fleet"><img src="images/icon-fleet.png" alt="" width="420" height="226"></div>
+          <h3>Fleet Maintenance</h3>
+          <p>Emergency services, corporate fleet operators, and businesses with 2 or more vehicles can all benefit from On the Go Wash and Glow fleet maintenance services. Services include vehicle detailing, sanitization, cleaning of biohazard (and disinfection), and pre-sale cleaning.</p>
+          <blockquote>Service results in clean and safe fleet vehicles.</blockquote>
+          <a class="go" href="https://washandglow.ca/fleet/">Fleet <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+        </article>
+        <article class="svc" data-i="3" data-label="Solar Panels" data-icon="images/icon-solar.png">
+          <div class="m-img"><img src="images/solar-panel-cleaning.jpg" alt="Cleaning rooftop solar panels" loading="lazy"></div>
+          <div class="ic"><img src="images/icon-solar.png" alt="" width="360" height="309"></div>
+          <h3>Solar Panel Cleaning</h3>
+          <p>Clean solar panels improve the amount of energy (substantially) that a solar panel can produce. Solar panels are often expensive components for power generation so they must be cleaned with care. On the Go Wash and Glow offers cost-effective solar panel cleaning solutions.</p>
+          <a class="go" href="https://washandglow.ca/solar-panels/">Solar Panels <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+        </article>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="commercial" aria-labelledby="cpw">
-  <img class="splash" src="images/water-splash.jpg" alt="" aria-hidden="true" loading="lazy" width="1600" height="951">
+  <div class="bg"><img src="images/parking-lot-cleaning.jpg" alt="" loading="lazy" width="1200" height="896"></div>
   <div class="wrap">
-    <h2 id="cpw">Commercial Pressure Washing</h2>
-    <p class="intro">Services provided include: pressure washing, window cleaning, parking lot cleaning, sidewalk cleaning, and high dusting.</p>
-    <ul class="chips">
-      <li>Pressure washing</li><li>Window cleaning</li><li>Parking lot cleaning</li><li>Sidewalk cleaning</li><li>High dusting</li>
-    </ul>
-    <p class="note">Scheduled cleaning ensure the work is done efficiently and that the property is maintained. On the Go Wash and Glow can get more done and reduce operating costs.</p>
-    <div class="trio">
-      <div><img src="images/icon-pressure-washing.png" alt="" width="138" height="167"><b>Pressure Washing</b></div>
-      <div><img src="images/icon-window-cleaning.png" alt="" width="148" height="145"><b>Window Cleaning</b></div>
-      <div><svg viewBox="0 0 54 60" aria-hidden="true"><g fill="none" stroke="#F79731" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 26h18v28H10z"/><path d="M14 26v-8h10v8M24 18h12l4 4"/></g><g fill="#F79731"><circle cx="46" cy="16" r="2.6"/><circle cx="50" cy="24" r="2.6"/><circle cx="44" cy="30" r="2.6"/><circle cx="50" cy="8" r="2"/></g></svg><b>Soft Washing</b></div>
+    <div>
+      <h2 id="cpw" class="display">Commercial Pressure Washing</h2>
+      <p class="intro">Services provided include: pressure washing, window cleaning, parking lot cleaning, sidewalk cleaning, and high dusting.</p>
+      <ul class="chips">
+        <li>Pressure washing</li><li>Window cleaning</li><li>Parking lot cleaning</li><li>Sidewalk cleaning</li><li>High dusting</li>
+      </ul>
+      <p class="note">Scheduled cleaning ensure the work is done efficiently and that the property is maintained. On the Go Wash and Glow can get more done and reduce operating costs.</p>
+      <a class="btn btn-sun" style="margin-top:34px" href="https://washandglow.ca/commercial-services/">Commercial</a>
+    </div>
+    <div class="inset">
+      <div class="pic"><img src="images/commercial-sidewalk.jpg" alt="Technician pressure washing a storefront sidewalk" loading="lazy" width="1288" height="768"></div>
+      <div class="trio">
+        <div><img src="images/icon-pressure-washing.png" alt="" width="138" height="167"><b>Pressure Washing</b></div>
+        <div><img src="images/icon-window-cleaning.png" alt="" width="148" height="145"><b>Window Cleaning</b></div>
+        <div><svg viewBox="0 0 54 60" aria-hidden="true"><g fill="none" stroke="#F79731" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 26h18v28H10z"/><path d="M14 26v-8h10v8M24 18h12l4 4"/></g><g fill="#F79731"><circle cx="46" cy="16" r="2.6"/><circle cx="50" cy="24" r="2.6"/><circle cx="44" cy="30" r="2.6"/><circle cx="50" cy="8" r="2"/></g></svg><b>Soft Washing</b></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="gallery" aria-label="Our work">
-  <div class="wrap strip">
-    <figure><img src="images/eavestrough-cleaning.jpg" alt="Worker on a ladder cleaning eavestroughs" loading="lazy" width="600" height="593"></figure>
-    <figure><img src="images/deck-washing.jpg" alt="Pressure washing a wooden deck" loading="lazy" width="596" height="599"></figure>
-    <figure><img src="images/bin-washing.jpg" alt="Clean blue commercial waste bin" loading="lazy" width="600" height="598"></figure>
-    <figure><img src="images/solar-panel-cleaning.jpg" alt="Brush cleaning solar panels" loading="lazy" width="600" height="584"></figure>
+<section class="gallery" aria-label="Residential work">
+  <div class="wrap bento">
+    <figure><img src="images/deck-washing.jpg" alt="Pressure washing restoring a weathered wooden deck" loading="lazy" width="1024" height="812"><figcaption>Decks and fences</figcaption></figure>
+    <figure><img src="images/eavestrough-cleaning.jpg" alt="Clearing leaves out of an eavestrough" loading="lazy" width="1024" height="812"><figcaption>Eavestroughs and gutters</figcaption></figure>
+    <figure><img src="images/window-cleaning.jpg" alt="Squeegee cleaning a storefront window" loading="lazy" width="1024" height="1024"><figcaption>Windows</figcaption></figure>
   </div>
 </section>
 
 <section class="contact" id="contact">
   <div class="wrap">
-    <div class="grid">
+    <div class="c-grid">
       <div class="c-info">
-        <h2>Contact Us</h2>
-        <a class="big" href="tel:+17806674233">(780) 667-4233</a>
-        <a class="mail" href="mailto:jason@washandglow.ca">jason@washandglow.ca</a>
+        <div class="bgimg"><img src="images/fleet-detailing.jpg" alt="" loading="lazy"></div>
+        <h2 class="display">Contact Us</h2>
+        <a class="c-row" href="tel:+17806674233"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></i><span><small>Phone</small><b>(780) 667-4233</b></span></a>
+        <a class="c-row" href="mailto:jason@washandglow.ca"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></i><span><small>Email</small><b>jason@washandglow.ca</b></span></a>
         <p class="ins">On The Go Wash and Glow fully insured, and workers are covered by WCB. All services are performed by a licensed and registered Edmonton company.</p>
       </div>
       <form class="c-form" action="mailto:jason@washandglow.ca" method="post" enctype="text/plain">
@@ -494,7 +510,7 @@ footer.site::before{content:"";position:absolute;left:0;right:0;top:0;height:6px
   <div class="wrap">
     <div class="f-top">
       <div>
-        <a href="https://washandglow.ca/"><img class="logo" src="images/logo-light.svg" alt="On The Go Wash and Glow, Mobile Cleaning Solutions" width="260" height="58"></a>
+        <a href="https://washandglow.ca/"><img class="logo" src="images/logo-light.svg" alt="On The Go Wash and Glow, Mobile Cleaning Solutions" width="270" height="60"></a>
         <p class="blurb">We provide automotive fleet detailing, residential exterior cleaning, pressure washing, and soft washing services.</p>
       </div>
       <div>
@@ -520,8 +536,8 @@ footer.site::before{content:"";position:absolute;left:0;right:0;top:0;height:6px
         <ul>
           <li><a href="tel:+17806674233">(780) 667-4233</a></li>
           <li><a href="mailto:jason@washandglow.ca">jason@washandglow.ca</a></li>
-          <li>Fully insured, WCB covered</li>
-          <li>Edmonton, Alberta</li>
+          <li>Fully insured, workers covered by WCB</li>
+          <li>Licensed and registered Edmonton company</li>
         </ul>
       </div>
     </div>
@@ -540,22 +556,23 @@ footer.site::before{content:"";position:absolute;left:0;right:0;top:0;height:6px
   btn.addEventListener('click',function(){var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
   nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded','false')}});
 
-  var route=document.getElementById('route'),path=document.getElementById('roadPath'),scoot=document.getElementById('scoot');
-  if(!route||!path||!scoot)return;
-  var len=path.getTotalLength(),last=null,ticking=false;
-  function place(){
-    ticking=false;
-    if(getComputedStyle(scoot).display==='none')return;
-    var r=route.getBoundingClientRect(),vh=window.innerHeight;
-    var p=(vh*0.55-r.top)/r.height;p=Math.max(0,Math.min(1,p));
-    var pt=path.getPointAtLength(p*len),ahead=path.getPointAtLength(Math.min(len,p*len+4));
-    scoot.style.left=(pt.x/1000*100)+'%';scoot.style.top=(pt.y/1600*100)+'%';
-    var dx=ahead.x-pt.x;
-    if(Math.abs(dx)>0.3)last=dx<0;
-    scoot.style.transform=last?'scaleX(-1)':'none';
+  var frame=document.getElementById('frame');
+  if(!frame||!('IntersectionObserver' in window))return;
+  var imgs=frame.querySelectorAll('img[data-i]'),blade=frame.querySelector('.blade'),
+      lblT=document.getElementById('lblText'),lblI=document.getElementById('lblIcon'),
+      svcs=document.querySelectorAll('.svc'),cur=0;
+  function show(i){
+    if(i===cur)return;
+    imgs.forEach(function(im){im.classList.remove('was')});
+    imgs[cur].classList.remove('on');imgs[cur].classList.add('was');
+    imgs[i].classList.add('on');
+    blade.classList.remove('go');void blade.offsetWidth;blade.classList.add('go');
+    svcs.forEach(function(s){s.classList.toggle('active',+s.dataset.i===i)});
+    lblT.textContent=svcs[i].dataset.label;lblI.src=svcs[i].dataset.icon;
+    cur=i;
   }
-  function req(){if(!ticking){ticking=true;requestAnimationFrame(place)}}
-  window.addEventListener('scroll',req,{passive:true});window.addEventListener('resize',req);place();
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)show(+e.target.dataset.i)})},{rootMargin:'-45% 0px -45% 0px'});
+  svcs.forEach(function(s){io.observe(s)});
 })();
 </script>
 </body>

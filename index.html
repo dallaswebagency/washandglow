@@ -73,12 +73,12 @@ nav.main a:hover::after{transform:scaleX(1)}
 /* hero */
 .hero{position:relative;min-height:min(88vh,860px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;isolation:isolate;background:var(--char)}
 .hero-bg{position:absolute;inset:0;z-index:-2}
-.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:60% 45%;animation:settle 9s ease-out forwards;transform:scale(1.09)}
-@keyframes settle{to{transform:scale(1)}}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:settle 9s ease-out forwards;transform:scaleX(-1) scale(1.09)}
+@keyframes settle{to{transform:scaleX(-1) scale(1)}}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
-  linear-gradient(90deg,rgba(22,26,30,.92) 0%,rgba(22,26,30,.78) 32%,rgba(22,26,30,.25) 62%,rgba(22,26,30,0) 80%),
+  linear-gradient(90deg,rgba(22,26,30,.9) 0%,rgba(22,26,30,.72) 34%,rgba(22,26,30,.15) 60%,rgba(22,26,30,0) 75%),
   linear-gradient(0deg,rgba(22,26,30,.7) 0%,rgba(22,26,30,0) 40%)}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end;padding:120px 0 170px}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr;gap:40px;align-items:end;padding:130px 0 180px}
 .wipe{position:relative;display:inline-block}
 .wipe h1{font-size:clamp(3.1rem,7vw,6.6rem);line-height:.93;color:#fff}
 .wipe h1 span{display:block;color:var(--glow)}
@@ -98,13 +98,7 @@ nav.main a:hover::after{transform:scaleX(1)}
 .sub{margin-top:14px;color:#D2DAE1;max-width:50ch}
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
 
-.hero-card{justify-self:end;width:100%;max-width:360px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:26px;padding:26px 26px 24px;backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);animation:rise .9s var(--ease) 1.4s both}
 @keyframes rise{from{opacity:0;transform:translateY(24px)}}
-.hero-card img{width:96px}
-.hero-card b{display:block;margin-top:14px;font-stretch:var(--wide);font-size:1.15rem;line-height:1.2}
-.hero-card p{margin-top:8px;font-size:.92rem;color:#E1E7EC;line-height:1.5}
-.hero-card a{display:block;margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.25);font-stretch:var(--wide);font-weight:800;font-size:1.3rem;text-decoration:none}
-.hero-card a:hover{color:var(--glow)}
 
 .livery{position:absolute;left:-5%;right:-5%;bottom:58px;height:46px;z-index:2;transform:rotate(-2.2deg);transform-origin:left;background:linear-gradient(180deg,var(--glow) 0 62%,transparent 62% 70%,var(--sun) 70% 100%);box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .rider{position:absolute;z-index:3;bottom:84px;left:-140px;width:92px;animation:ride 2.6s cubic-bezier(.2,.8,.25,1) .9s forwards}
@@ -175,7 +169,7 @@ nav.main a:hover::after{transform:scaleX(1)}
 .commercial .note{margin-top:28px;max-width:52ch;color:#B9C4CE}
 .inset{position:relative}
 .inset .pic{border-radius:30px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
-.inset .pic img{width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+.inset .pic img{width:100%;height:100%;object-fit:cover;object-position:38% 50%}
 .inset::before{content:"";position:absolute;inset:26px -26px -26px 26px;border-radius:30px;border:2px solid var(--glow);z-index:-1}
 .trio{position:absolute;left:-60px;bottom:-30px;right:30px;display:grid;grid-template-columns:repeat(3,1fr);background:var(--paper);color:var(--char);border-radius:22px;box-shadow:var(--shadow-lg);overflow:hidden}
 .trio div{display:flex;flex-direction:column;align-items:center;gap:10px;padding:20px 10px;text-align:center}
@@ -185,7 +179,7 @@ nav.main a:hover::after{transform:scaleX(1)}
 
 /* gallery */
 .gallery{padding:130px 0 110px}
-.bento{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:20px;height:min(82vh,720px)}
+.bento{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:20px;height:min(86vh,760px)}
 .bento figure{position:relative;margin:0;border-radius:30px;overflow:hidden;background:var(--char)}
 .bento figure:first-child{grid-row:1/3}
 .bento img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
@@ -246,7 +240,7 @@ footer.site::before{content:"";position:absolute;left:0;right:0;top:0;height:6px
   .mobile-nav a{padding:.75em .2em;font-weight:600;text-decoration:none;border-bottom:1px solid var(--line)}
   .hero .wrap{grid-template-columns:1fr;padding:90px 0 170px}
   .hero::before{background:linear-gradient(0deg,rgba(22,26,30,.92) 0%,rgba(22,26,30,.7) 55%,rgba(22,26,30,.35) 100%)}
-  .hero-card{justify-self:start}
+
   .tickets{grid-template-columns:1fr}
   .statement{grid-template-columns:1fr;gap:26px}
   .show{grid-template-columns:1fr;gap:0;margin-top:40px}
@@ -290,7 +284,7 @@ footer.site::before{content:"";position:absolute;left:0;right:0;top:0;height:6px
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}
   .grime,.squeegee,.frame .blade{display:none}
-  .hero-bg img{transform:none}
+  .hero-bg img{transform:scaleX(-1)}
   .rider{left:calc(100% - 180px);bottom:126px}
 }
 </style>
@@ -343,7 +337,7 @@ footer.site::before{content:"";position:absolute;left:0;right:0;top:0;height:6px
 
 <main>
 <section class="hero">
-  <div class="hero-bg"><img src="images/hero-residential-soft-wash.jpg" alt="On The Go Wash and Glow technician soft washing the siding of an Edmonton home" width="1212" height="768" fetchpriority="high"></div>
+  <div class="hero-bg"><img src="images/hero-soft-wash-golden-hour.jpg" alt="Technician soft washing the siding of an Edmonton home at sunset" width="1376" height="768" fetchpriority="high"></div>
   <div class="wrap">
     <div>
       <div class="wipe">
@@ -360,12 +354,6 @@ footer.site::before{content:"";position:absolute;left:0;right:0;top:0;height:6px
         <a class="btn btn-glass" href="#contact">Contact Us</a>
       </div>
     </div>
-    <aside class="hero-card" aria-label="Contact">
-      <img src="images/icon-fleet.png" alt="" width="420" height="226">
-      <b>Mobile cleaning solutions</b>
-      <p>On The Go Wash and Glow fully insured, and workers are covered by WCB.</p>
-      <a href="tel:+17806674233">(780) 667-4233</a>
-    </aside>
   </div>
   <div class="livery" aria-hidden="true"></div>
   <div class="rider" aria-hidden="true"><img src="images/scooter.png" alt=""></div>
@@ -403,8 +391,8 @@ footer.site::before{content:"";position:absolute;left:0;right:0;top:0;height:6px
     <div class="show">
       <div class="frame" id="frame" aria-hidden="true">
         <img class="on" data-i="0" src="images/hero-residential-soft-wash.jpg" alt="">
-        <img data-i="1" src="images/commercial-sidewalk.jpg" alt="">
-        <img data-i="2" src="images/fleet-detailing.jpg" alt="">
+        <img data-i="1" src="images/commercial-plaza-pressure-washing.jpg" alt="">
+        <img data-i="2" src="images/fleet-emergency-vehicle-detailing.jpg" alt="">
         <img data-i="3" src="images/solar-panel-cleaning.jpg" alt="">
         <span class="blade"></span>
         <span class="label"><i><img id="lblIcon" src="images/icon-residential.png" alt=""></i><span id="lblText">Residential</span></span>
@@ -420,14 +408,14 @@ footer.site::before{content:"";position:absolute;left:0;right:0;top:0;height:6px
           <a class="go" href="https://washandglow.ca/residential/">Residential <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
         </article>
         <article class="svc" data-i="1" data-label="Commercial" data-icon="images/icon-commercial.png">
-          <div class="m-img"><img src="images/commercial-sidewalk.jpg" alt="Pressure washing a commercial sidewalk" loading="lazy"></div>
+          <div class="m-img"><img src="images/commercial-plaza-pressure-washing.jpg" alt="Pressure washing the entrance plaza of an office building" loading="lazy"></div>
           <div class="ic"><img src="images/icon-commercial.png" alt="" width="360" height="341"></div>
           <h3>Commercial Services</h3>
           <p>Commercial property managers, store owners, and even realtors recommend On the Go Wash and Glow to clean commercial exteriors and facilities. Improve the value of the property for sale, impress your tenants, and attract more customers with a clean property at a better rate and with work being done by professional and courteous cleaners.</p>
           <a class="go" href="https://washandglow.ca/commercial-services/">Commercial <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
         </article>
         <article class="svc" data-i="2" data-label="Fleet" data-icon="images/icon-fleet.png">
-          <div class="m-img"><img src="images/fleet-detailing.jpg" alt="Washing a white fleet van" loading="lazy"></div>
+          <div class="m-img"><img src="images/fleet-emergency-vehicle-detailing.jpg" alt="Detailing an emergency services vehicle" loading="lazy"></div>
           <div class="ic fleet"><img src="images/icon-fleet.png" alt="" width="420" height="226"></div>
           <h3>Fleet Maintenance</h3>
           <p>Emergency services, corporate fleet operators, and businesses with 2 or more vehicles can all benefit from On the Go Wash and Glow fleet maintenance services. Services include vehicle detailing, sanitization, cleaning of biohazard (and disinfection), and pre-sale cleaning.</p>
@@ -459,7 +447,7 @@ footer.site::before{content:"";position:absolute;left:0;right:0;top:0;height:6px
       <a class="btn btn-sun" style="margin-top:34px" href="https://washandglow.ca/commercial-services/">Commercial</a>
     </div>
     <div class="inset">
-      <div class="pic"><img src="images/commercial-sidewalk.jpg" alt="Technician pressure washing a storefront sidewalk" loading="lazy" width="1288" height="768"></div>
+      <div class="pic"><img src="images/high-dusting-storefront.jpg" alt="Technician high dusting a storefront canopy with an extension pole" loading="lazy" width="1008" height="896"></div>
       <div class="trio">
         <div><img src="images/icon-pressure-washing.png" alt="" width="138" height="167"><b>Pressure Washing</b></div>
         <div><img src="images/icon-window-cleaning.png" alt="" width="148" height="145"><b>Window Cleaning</b></div>
@@ -471,7 +459,9 @@ footer.site::before{content:"";position:absolute;left:0;right:0;top:0;height:6px
 
 <section class="gallery" aria-label="Residential work">
   <div class="wrap bento">
-    <figure><img src="images/deck-washing.jpg" alt="Pressure washing restoring a weathered wooden deck" loading="lazy" width="1024" height="812"><figcaption>Decks and fences</figcaption></figure>
+    <figure><img src="images/fence-restoration.jpg" alt="Fence with weathered grey boards next to freshly cleaned cedar boards" loading="lazy" width="1024" height="1024"><figcaption>Fences</figcaption></figure>
+    <figure><img src="images/deck-washing.jpg" alt="Pressure washing restoring a weathered wooden deck" loading="lazy" width="1024" height="812"><figcaption>Decks</figcaption></figure>
+    <figure><img src="images/soft-wash-siding.jpg" alt="Soft wash foam spraying onto vinyl house siding" loading="lazy" width="1024" height="812"><figcaption>Soft washing</figcaption></figure>
     <figure><img src="images/eavestrough-cleaning.jpg" alt="Clearing leaves out of an eavestrough" loading="lazy" width="1024" height="812"><figcaption>Eavestroughs and gutters</figcaption></figure>
     <figure><img src="images/window-cleaning.jpg" alt="Squeegee cleaning a storefront window" loading="lazy" width="1024" height="1024"><figcaption>Windows</figcaption></figure>
   </div>
